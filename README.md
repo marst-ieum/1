@@ -1,4 +1,4 @@
-# Random Arcade
+# Random
 
 그냥 랜덤입니다. 🎲
 
